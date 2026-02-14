@@ -1,0 +1,8 @@
+{
+  "name": "RANKERS STUDY SPACE",
+  "description": "An AI-integrated learning platform for PDF management, AI mock tests, image-based creative editing, and a collaborative student dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
